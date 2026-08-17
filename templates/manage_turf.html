@@ -1,0 +1,46 @@
+{% extends 'turf_manager_home.html' %}
+
+{% block turf %}
+
+{%for message in messages%}
+<div class="d-flex flex-column text-center mb-5 pt-5">
+    <h4 class="text-secondary mb-3">{{message}}</h4>
+</div>
+{%endfor%}
+<br><br>
+<div class="row py-2">
+    <div class="col-sm-6">
+        <div class="d-flex flex-column">
+            <div class="d-flex align-items-center mb-2">
+                <h1></h1>
+                <h5 class="text-truncate m-0">
+                    <a href="{%url 'manager_home'%}" class="nav-item nav-link"></a>
+                </h5>
+            </div>
+            
+        </div>
+    <div class="col-sm-6">
+        <div class="d-flex flex-column">
+            <div class="d-flex align-items-center mb-2">
+                <h1></h1>
+                <h5 class="text-truncate m-0">
+                    <a href="{%url 'add_turf' %}" class="nav-item nav-link">Add Turf</a>
+                </h5>
+            </div>
+            
+        </div>
+    </div>
+    <div class="col-sm-6">
+        <div class="d-flex flex-column">
+            <div class="d-flex align-items-center mb-2">
+                <h1></h1>
+                <h5 class="text-truncate m-0">
+                    <a href="{%url 'edit_turf'%}" class="nav-item nav-link">Edit Turf</a>
+                </h5>
+            </div>
+           
+        </div>
+    </div>
+</div>
+
+{% endblock %}

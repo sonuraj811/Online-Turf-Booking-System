@@ -1,0 +1,47 @@
+{% extends 'turf_manager_home.html' %}
+
+{% block turf %}
+<!-- add turf Start -->
+<div class="container-fluid pt-5">
+    <div class="d-flex flex-column text-center mb-5 pt-5">
+        <h4 class="text-secondary mb-3"></h4>
+        <h3 class="display-4 m-0"> Add<span class="text-primary">Turf</span></h3>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-12 col-sm-8 mb-5">
+            <div class="contact-form">
+                <div id="success"></div>
+                <form method = 'POST'>
+                    {% csrf_token %}
+                    <div class="control-group">
+                        <label for="area">Select Turf Area</label>
+                        <select class="custom-select border-0 px-4" style="height: 47px;" name='area' id='area'>
+                            <option value="Kochi">Kochi</option>
+                            <option value="Bangaloor">Bangaloor</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Kottayam">Kottayam</option>
+                            <option value="Kozhikode">Kozhikode</option>
+                            <option value="Thrivandram">Thrivandram</option>
+
+                        </select>
+                    </div> <br>
+                    <div class="control-group">
+                        <label for="catogary">Selact Turf Catogary</label>
+                        <select class="custom-select border-0 px-4" style="height: 47px;" name= 'catogary' id='catogary'>
+                            <option value="Cricket">Cricket</option>
+                            <option value="Football">Football</option>
+                            <option value="Badminton">Badminton</option>
+                        </select>
+                    </div><br>
+                    <div class="control-group">
+                        <label for="subject">Enter Turf Name</label>
+                        <input type="text" name='turf_name' class="form-control p-4" id="subject" required="required" data-validation-required-message="Please enter Turf name" />
+                        <p class="help-block text-danger"></p>
+                    </div>
+                    <div>
+                        <button class="btn btn-primary py-3 px-5" type="submit" id="sendMessageButton">Add Turf</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+{% endblock %}
